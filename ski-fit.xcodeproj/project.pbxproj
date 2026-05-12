@@ -39,6 +39,16 @@
 		B4083D962FAA39B3007B33E9 /* ski-fit Watch App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "ski-fit Watch App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		B4083DB42FAE47DC007B33E9 /* Exceptions for "ski-fit Watch App" folder in "ski-fit Watch App" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = B4083D952FAA39B3007B33E9 /* ski-fit Watch App */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		B4083D8B2FAA39B2007B33E9 /* ski-fit */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
@@ -47,6 +57,9 @@
 		};
 		B4083D9A2FAA39B3007B33E9 /* ski-fit Watch App */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				B4083DB42FAE47DC007B33E9 /* Exceptions for "ski-fit Watch App" folder in "ski-fit Watch App" target */,
+			);
 			path = "ski-fit Watch App";
 			sourceTree = "<group>";
 		};
@@ -339,12 +352,16 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "ski-fit Watch App/ski-fit Watch App.entitlements";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = X77FX5RHM3;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				"INFOPLIST_FILE[sdk=*]" = "ski-fit Watch App/Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = "ski-fit";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "ski-fit needs access to HealthKit to read your workout data.";
+				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "ski-fit needs access to HealthKit to save your ski workouts.";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
 				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = "AlecSuperCoolDude.ski-fit";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -372,12 +389,17 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "ski-fit Watch App/ski-fit Watch AppRelease.entitlements";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = X77FX5RHM3;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "ski-fit Watch App/Info.plist";
+				"INFOPLIST_FILE[sdk=*]" = "ski-fit Watch App/Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = "ski-fit";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "ski-fit needs access to HealthKit to read your workout data.";
+				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "ski-fit needs access to HealthKit to save your ski workouts.";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
 				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = "AlecSuperCoolDude.ski-fit";
 				LD_RUNPATH_SEARCH_PATHS = (
