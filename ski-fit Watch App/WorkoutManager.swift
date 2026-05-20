@@ -69,13 +69,17 @@ class WorkoutManager: NSObject {
     }
 
     func endWorkout() async {
-        session?.end()
+        guard isActive else { return }
+        isActive = false
+
+        if let session, session.state == .running || session.state == .paused {
+            session.end()
+        }
         if let builder {
             try? await builder.endCollection(at: Date())
             _ = try? await builder.finishWorkout()
         }
         stopAltimeterUpdates()
-        isActive = false
     }
 
     // MARK: - Altimeter
@@ -146,7 +150,7 @@ extension WorkoutManager: HKWorkoutSessionDelegate {
 
 // MARK: - HKLiveWorkoutBuilderDelegate
 
-extension WorkoutManager: @preconcurrency HKLiveWorkoutBuilderDelegate {
+extension WorkoutManager: HKLiveWorkoutBuilderDelegate {
     nonisolated func workoutBuilder(_ workoutBuilder: HKLiveWorkoutBuilder,
                                     didCollectDataOf collectedTypes: Set<HKSampleType>) {
         DispatchQueue.main.async { [weak self] in
