@@ -8,5 +8,7 @@
 	<string>ski-fit needs access to HealthKit to read your workout data.</string>
 	<key>UIBackgroundModes</key>
 	<array/>
+	<key>WKCompanionAppBundleIdentifier</key>
+	<string>com.alecferguson.skifit</string>
 </dict>
 </plist>

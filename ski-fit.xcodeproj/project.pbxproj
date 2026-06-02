@@ -367,7 +367,7 @@
 				INFOPLIST_KEY_NSHealthShareUsageDescription = "ski-fit needs access to HealthKit to read your workout data.";
 				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "ski-fit needs access to HealthKit to save your ski workouts.";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
-				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = "AlecSuperCoolDude.ski-fit";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -405,13 +405,13 @@
 				INFOPLIST_KEY_NSHealthShareUsageDescription = "ski-fit needs access to HealthKit to read your workout data.";
 				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "ski-fit needs access to HealthKit to save your ski workouts.";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
-				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = "AlecSuperCoolDude.ski-fit";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "AlecSuperCoolDude.ski-fit.watchkitapp";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.alecferguson.skifit.ski-fit.watchkitapp";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = watchos;
 				SKIP_INSTALL = YES;
